@@ -27,10 +27,15 @@ Once the workflow completes, log in to the AWS Management Console to verify that
 Add the following secrets in your GitHub repository:
 AWS_ACCESS_KEY_ID: Your AWS Access Key ID.
 AWS_SECRET_ACCESS_KEY: Your AWS Secret Access Key.
+
 To add secrets:
 Go to your repository on GitHub.
+
 Navigate to Settings > Secrets and variables > Actions.
 Add the secrets with the appropriate names.
+
 How to Trigger Workflows
+
 **# Provision Workflow:**
+
 Push changes to the main branch to trigger the provisioning workflow automatically.
