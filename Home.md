@@ -4,7 +4,7 @@ This guide explains how to provision and destroy EC2 instances using GitHub Acti
 
 **Prerequisites**
 **AWS Account:** Ensure you have an AWS account with sufficient permissions to create and destroy EC2 instances.
-GitHub Secrets: Add your AWS credentials as GitHub Secrets:
+# GitHub Secrets: Add your AWS credentials as GitHub Secrets:
 AWS_ACCESS_KEY_ID
 AWS_SECRET_ACCESS_KEY
 
